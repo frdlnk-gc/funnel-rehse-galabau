@@ -1,0 +1,32 @@
+{
+ "firma": "REHSE Garten- und Landschaftsbau",
+ "p": "#0A5227",
+ "ort": "Erfurt",
+ "umg": "Erfurt · Weimar · Arnstadt",
+ "zentrum": [
+  50.9793725,
+  11.0557116
+ ],
+ "logo": "logo-hd.png",
+ "stelle": "Vorarbeiter Grünanlagenpflege (m/w/d)",
+ "frage": "Lust auf einen kurzen Freitag?",
+ "frage_sub": "Als Vorarbeiter bei REHSE in Erfurt: unbefristet, keine Montage mit Übernachtung, 14 € Tagegeld ab 8 Std. Außeneinsatz.",
+ "f_photo": [
+  "img/foto-hd-wohnanlage-weg.jpg",
+  "50% 50%"
+ ],
+ "z_T": 380,
+ "zwei": {
+  "h": "Staudenbeet oder Heckenschnitt – du leitest die Pflege.",
+  "a": [
+   "Staudenbeete",
+   "img/foto-hd-staudenbeet.jpg",
+   "50% 50%"
+  ],
+  "b": [
+   "Gehölzschnitt",
+   "img/foto-hd-baumschnitt.jpg",
+   "50% 30%"
+  ]
+ }
+}

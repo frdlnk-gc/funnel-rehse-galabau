@@ -1,0 +1,36 @@
+{
+ "name": "V04-collage",
+ "logo": "logo-hd.png",
+ "fotos": [
+  "img/foto-hd-baumschnitt.jpg",
+  "img/foto-hd-staudenbeet.jpg",
+  "img/foto-hd-mitarbeiter-anhaenger.jpg"
+ ],
+ "fokus": [
+  [
+   0.5,
+   0.35
+  ],
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.6,
+   0.5
+  ]
+ ],
+ "primary": "#0A5227",
+ "ink": "#1B1B1B",
+ "headline": [
+  "Vorarbeiter",
+  "Grünanlagenpflege"
+ ],
+ "headline_zusatz": "(m/w/d)",
+ "ort": "Erfurt · Weimar · Arnstadt",
+ "cta": [
+  "Jetzt unverbindliches",
+  "Job-Angebot erhalten –",
+  "mit 1 Klick!"
+ ]
+}
