@@ -1,0 +1,131 @@
+{
+ "firma": "REHSE Garten- und Landschaftsbau",
+ "firma_genitiv": "von REHSE Garten- und Landschaftsbau",
+ "stelle": "Vorarbeiter Grünanlagenpflege (m/w/d)",
+ "ort": "Erfurt",
+ "plz": "99085",
+ "branche": "galabau",
+ "stelle_id": 1559,
+ "farbe_primary": "#0A5227",
+ "farbe_secondary": "#68B545",
+ "region_badge": "Erfurt & Umgebung",
+ "benefit_top": "Kurzer Freitag",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Kurzer Freitag",
+  "Keine Montageeinsätze mit Übernachtung",
+  "14 € Tagegeld ab 8 Stunden Außeneinsatz",
+  "Betriebliche Altersvorsorge & Firmenhandy",
+  "Kostenübernahme für den Anhängerführerschein",
+  "Urlaubsanspruch wächst mit der Betriebszugehörigkeit",
+  "Kostenlose Gartengeräte zur privaten Nutzung",
+  "Getränke-Flatrate & Gesundheitsangebote",
+  "Flache Hierarchien, freundliches Arbeitsklima & regelmäßige Firmenfeiern"
+ ],
+ "aufgaben": [
+  "Du führst und leitest das Team bei den Pflegearbeiten an – mit Schwerpunkt auf Pflanzflächen, Staudenbeeten und Grünflächen",
+  "Du stellst die fachgerechte Ausführung aller Arbeiten sicher, vor allem bei Gehölz- und Heckenschnitten",
+  "Du dokumentierst die ausgeführten Arbeiten",
+  "Du sorgst dafür, dass alle Sicherheitsvorschriften eingehalten werden"
+ ],
+ "anforderung": "Du bringst Berufserfahrung in der Grünanlagenpflege oder im Garten- und Landschaftsbau mit, dazu Erfahrung in der Personalführung – idealerweise als Vorarbeiter. Du arbeitest selbstständig, strukturiert und zuverlässig, hast Organisationsgeschick, Führerschein Klasse B (BE wünschenswert) und Freude an der Arbeit im Freien.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Grünanlagenpflege",
+   "icon": "🌿",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung als Vorarbeiter",
+     "icon": "🦺"
+    },
+    {
+     "label": "Andere Führungserfahrung",
+     "icon": "👥"
+    },
+    {
+     "label": "Noch keine Führungserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Garten- und Landschaftsbau",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung als Vorarbeiter",
+     "icon": "🦺"
+    },
+    {
+     "label": "Andere Führungserfahrung",
+     "icon": "👥"
+    },
+    {
+     "label": "Noch keine Führungserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "30+",
+    "label": "Jahre in Erfurt"
+   }
+  ],
+  "text": "Die REHSE Garten- und Landschaftsbau GmbH ist ein inhabergeführtes Familienunternehmen aus Erfurt. Seit über 30 Jahren betreut das Team in der Landeshauptstadt Thüringens die Außenanlagen für private, gewerbliche und öffentliche Auftraggeber."
+ },
+ "kunde_tab": "136 REHSE GaLaBau",
+ "quelle": "https://rehse-galabau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-staudenbeet.jpg",
+ "bilder": [
+  "img/f02-baumschnitt.jpg",
+  "img/f03-mitarbeiter-anhaenger.jpg",
+  "img/f05-wohnanlage-weg.jpg",
+  "img/f06-natursteinmauer-bagger.jpg",
+  "img/f04-gruenanlage-baeume.jpg",
+  "img/f08-spielplatz.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Erfurt (99085)"
+ },
+ "meta_geo": [
+  "Anton-Lucius-Straße 6, 99085 Erfurt"
+ ]
+}
