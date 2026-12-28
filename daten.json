@@ -28,7 +28,7 @@
   "Du dokumentierst die ausgeführten Arbeiten",
   "Du sorgst dafür, dass alle Sicherheitsvorschriften eingehalten werden"
  ],
- "anforderung": "Du bringst Berufserfahrung in der Grünanlagenpflege oder im Garten- und Landschaftsbau mit, dazu Erfahrung in der Personalführung – idealerweise als Vorarbeiter. Du arbeitest selbstständig, strukturiert und zuverlässig, hast Organisationsgeschick, Führerschein Klasse B (BE wünschenswert) und Freude an der Arbeit im Freien.",
+ "anforderung": "Du bringst Berufserfahrung in der Grünanlagenpflege oder im Garten- und Landschaftsbau mit, dazu Erfahrung in der Personalführung – idealerweise als Vorarbeiter (m/w/d). Du arbeitest selbstständig, strukturiert und zuverlässig, hast Organisationsgeschick, Führerschein Klasse B (BE wünschenswert) und Freude an der Arbeit im Freien.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
  "fachrichtungen": [
   {
@@ -37,7 +37,8 @@
    "qualifikationen": [
     {
      "label": "Erfahrung als Vorarbeiter",
-     "icon": "🦺"
+     "icon": "🦺",
+     "anzeige": "Erfahrung als Vorarbeiter (m/w/d)"
     },
     {
      "label": "Andere Führungserfahrung",
@@ -55,7 +56,8 @@
    "qualifikationen": [
     {
      "label": "Erfahrung als Vorarbeiter",
-     "icon": "🦺"
+     "icon": "🦺",
+     "anzeige": "Erfahrung als Vorarbeiter (m/w/d)"
     },
     {
      "label": "Andere Führungserfahrung",
